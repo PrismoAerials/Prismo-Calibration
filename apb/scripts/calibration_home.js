@@ -267,7 +267,7 @@ async function init() {
     } catch (_) {}
     setupChanged(); await history();
   } catch (_) {
-    $('connection').textContent = 'Calibration service unavailable. Start Sensor Cal and refresh this page.';
+    $('connection').textContent = 'Calibration service unavailable. Start Prismo Prism and refresh this page.';
     $('history').textContent = 'Saved sessions could not be loaded.';
   }
 }

@@ -14,7 +14,7 @@ import time
 import urllib.request
 
 HERE = Path(__file__).resolve().parent
-VERSION = "0.4.1"
+VERSION = "0.4.2"
 UNIT = "wingman-calibration.service"
 INSTALLER = "install-guided-calibration.py"
 PAYLOAD = (

@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "prismo-calibration"
-version = "0.4.1"
-description = "Easy sensor calibration for Orqa equipment with optional Prismo integration"
+version = "0.4.2"
+description = "Prismo Prism sensor calibration for Orqa equipment with optional Prismo integration"
 readme = "README.md"
 requires-python = ">=3.10,<3.13"
 dependencies = ["numpy==1.26.4", "opencv-python-headless==4.6.0.66"]
