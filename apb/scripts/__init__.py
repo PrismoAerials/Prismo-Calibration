@@ -1,1 +1,1 @@
-"""Prismo Calibration: portable sensor calibration with optional APB capture."""
+"""Prismo Prism: portable sensor calibration with optional APB capture."""

@@ -1,4 +1,6 @@
-# Prismo Calibration
+# Prismo Prism
+
+[Prismo Tactical · Prism](https://tactical.prismoaerials.com/prism)
 
 Part of the [PrismoAerials](https://github.com/PrismoAerials) flight family.
 
@@ -105,7 +107,7 @@ capture requirements and solver limits.
 | `apb/scripts/camera_imu_calibration.py` | Alignment solver, validation and export |
 | `apb/scripts/wingman_vio*.py`, `fusion_control.py` | Original camera and timing dependencies |
 | `apb/deploy/wingman-calibration.service` | APB systemd service |
-| `artifacts/0.4.1/` | Calibration-only APB installer, manifest and checksums |
+| `artifacts/0.4.2/` | Calibration-only APB installer, manifest and checksums |
 
 
 ## Verify
@@ -128,7 +130,7 @@ desktop launches default to `./sessions`.
 
 ## Calibration-only APB installer
 
-Version 0.4.1 installs the application under `/data/wingman/calibration-app`.
+Version 0.4.2 installs the application under `/data/wingman/calibration-app`.
 It preserves sessions under `/data/wingman/calibration`. It relies on an
 independently provided timestamped camera feed and fresh disarmed telemetry.
 It does not supply, overwrite or manage the camera service. Use the local
@@ -138,10 +140,10 @@ Rebuild from the repository root with `python3 tools/build_calibration_bundle.py
 Verify a trusted copy in a new empty directory before installation.
 
 ```sh
-cd artifacts/0.4.1
+cd artifacts/0.4.2
 sha256sum -c SHA256SUMS
 stage=$(mktemp -d)
-tar -xzf prismo-calibration-0.4.1.tar.gz -C "$stage"
+tar -xzf prismo-calibration-0.4.2.tar.gz -C "$stage"
 python3 -I "$stage/install-guided-calibration.py" --check-only
 ```
 
@@ -153,7 +155,7 @@ An installation receipt does not qualify an aircraft for flight.
 
 ## Origin and license
 
-This source snapshot starts with Prismo Calibration 0.4.1. It includes work
+This source snapshot starts with Prismo Calibration 0.4.1. The Prism name begins with release 0.4.2. It includes work
 from the AI Wingman calibration project and the Sensor Calibration Lab manual
 alignment workbench. The original development history and migration records
 are maintained separately. The license below continues to apply.

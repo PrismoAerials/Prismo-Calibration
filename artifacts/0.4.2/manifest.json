@@ -1,0 +1,29 @@
+{
+  "files": {
+    "alignment.css": "2dc363271d20834f0735579282c0e7451b693d690547ebdcfaa397b271ffb1fb",
+    "alignment.html": "a98d66fd382330df4f5b64e895416c813c7b31146a68c3dcd63cf5013aed3baa",
+    "alignment.js": "edf0b247c844f8f297190981126e9177a0aa2f6da7cbd61c759d2118c5e529f9",
+    "alignment_model.js": "10f60536be7b20afc799f159faa2d80b5ad401cde199a54eaf8ad25d4b302a4e",
+    "calibration_app.html": "6ad89495aa6ee987ba0aae15c5e40377fa28dd2a502d54fe424037dbb5eff200",
+    "calibration_app.py": "b66799f73fa13edfa99456119ad92be3425512d377a4b4e74aa4591f9c53f0ce",
+    "calibration_examples.py": "bb58f96e63e7913a8b0f4f186ea379f59174f5c47258b876903909e52e2ee12c",
+    "calibration_home.html": "880af0bfb2a343457e7e605a8c665e363f5ac1ebcace1d974424fb858743fc52",
+    "calibration_home.js": "4836a3400e4e67c1990baba12cac79ef0a7cc0309be1428578e3ec6d7bad80a2",
+    "calibration_imu.py": "481df911fe80b6304e4036624dc789830d8fca24b7172b6eb9ea1770a604ce1e",
+    "calibration_motion.py": "75c0121ab965aeabcf68a66770c00b4d9aeed243561238ce043fe04524efdd87",
+    "calibration_photos.py": "adb31e1899f0e5d80e532d42980f718a210792c233da6319b5f7064c0d429116",
+    "calibration_recordings.py": "97a11dad13c3b83c105263e35595fcaa035e61451edfabaf269d80c846ba0bb3",
+    "calibration_workspace.py": "4df0deb3f27366e83f83b6f64987319fb13a917ba4c83eb4362d58557c2c2765",
+    "camera_imu_calibration.py": "aed34abe1e7611c9c6a084b319b0183728906e2a97541907ac1aae8f0b040d3d",
+    "fusion_control.py": "80f492b520cbecba640db106f550e9656c7d1528ea8b51a769ddc8e7ec827a32",
+    "install-guided-calibration.py": "e3206d7a8c04960854f38df1cc8ab896335519dfcadd941209ab457743602f57",
+    "orqa_setup.py": "c83953ab38dc5edec928af2eaed45c0b4d2112f665d6b6d0153a021798643cc6",
+    "sensor_calibration.py": "a358e158082745dd9fd71d7b8504abc919d84e0dcc04dd85d84c380b768b8930",
+    "wingman-calibration.service": "388656f9cb92050968c86710183ff1c26eb74272f67e6d53eb534f42d43958d4",
+    "wingman_vio.py": "89fddd32bfe38406ed4c746966711466b051b118e99213a344401d129780a801",
+    "wingman_vio_native.py": "1b85e7f6b11e869ec3dee40a2f5262b3a7a52e8897791a4fa84f1dcfab3250d6"
+  },
+  "flight_qualified": false,
+  "schema": 2,
+  "version": "0.4.2"
+}
